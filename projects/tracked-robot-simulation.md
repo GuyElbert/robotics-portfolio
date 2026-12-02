@@ -37,7 +37,13 @@ The project provided practical experience in robotics simulation, sensor integra
 
 ## Demonstrations
 
-Demonstration videos will be added here.
+### 3D LiDAR Mapping
+
+This demonstration shows the simulated tracked robot operating in a Gazebo environment and generating a 3D map using simulated LiDAR data.
+
+The recording is played at 4x speed to demonstrate the mapping process in under one minute.
+
+[Watch the 3D Mapping Demonstration](../media/tracked-robot/TrackRat_Mapping_Demo.mp4)
 
 ## Project Attribution
 
