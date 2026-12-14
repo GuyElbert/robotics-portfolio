@@ -34,13 +34,21 @@ I worked on the hardware-to-software path for gas, range, and environmental meas
 
 *Sensor display integrated into the Cockpit environment during testing. This snapshot shows gas readings and an operator interface while the camera stream was connecting.*
 
+## Tunnel Rat — NDRF rescue trials
+
+[![Tunnel Rat operator monitoring a rescue retrieval trial](../media/systems-integration/tunnel-rat-trials-preview.jpg)](../media/systems-integration/tunnel-rat-ndrf-trials.mp4)
+
+[Watch the full Banergy rescue-trial video (MP4, 2:25)](../media/systems-integration/tunnel-rat-ndrf-trials.mp4)
+
+*Banergy's Tunnel Rat during borewell search-and-rescue trials with India's National Disaster Response Force (NDRF). My contribution to the collaborative project was integrating and troubleshooting gas and environmental sensors and their associated monitoring software before these trials. The footage demonstrates the team's wider robotic retrieval capabilities; the two-way audio integration was developed later.*
+
+*Video credit: Banergy.*
+
 ## Communications and audio
 
 - Prototyped microphone and speaker connections on a local Raspberry Pi platform before working with the Banergy robot.
 - Integrated and troubleshot Linux audio devices and network-based push-to-talk communication for robot-to-operator and operator-to-robot use.
 - Tested audio hardware and investigated device selection, playback level, and network connectivity during remote collaboration.
-
-Tunnel Rat rescue trials took place after the sensor-integration work and before the later audio integration. I do not attribute audio functionality to the earlier trial configuration.
 
 ## Standalone Raspberry Pi monitoring prototype
 
