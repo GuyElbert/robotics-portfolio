@@ -23,9 +23,9 @@ I developed a simulation environment for a tracked robotic platform intended for
 
 ### Simulated locomotion
 
-[![Gazebo tracked robot locomotion](../media/tracked-robot/locomotion-preview.jpg)](../media/tracked-robot/Screencast%20from%202026-10-30%2013-49-07.mp4)
+[![Gazebo tracked robot locomotion](../media/tracked-robot/locomotion-preview.jpg)](https://www.youtube.com/watch?v=O7rwmoh4Vcc)
 
-[Watch the locomotion demonstration (MP4)](../media/tracked-robot/Screencast%20from%202026-10-30%2013-49-07.mp4)
+[Watch the locomotion demonstration on YouTube](https://www.youtube.com/watch?v=O7rwmoh4Vcc)
 
 *Manual operation of the tracked robot in Gazebo.*
 

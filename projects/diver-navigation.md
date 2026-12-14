@@ -35,9 +35,9 @@ flowchart LR
 
 ## Demonstration
 
-[<img src="../media/diver-navigation/heading-demo-preview.jpg" alt="Handheld bench prototype demonstrating heading changes" width="240">](../media/diver-navigation/heading-demo.mp4)
+[<img src="../media/diver-navigation/heading-demo-preview.jpg" alt="Handheld bench prototype demonstrating heading changes" width="240">](https://www.youtube.com/watch?v=ojEziXrU8YA)
 
-[Watch the magnetometer and navigation display demo (MP4, 40 seconds)](../media/diver-navigation/heading-demo.mp4)
+[Watch the magnetometer and navigation display demo on YouTube (40 seconds)](https://www.youtube.com/watch?v=ojEziXrU8YA)
 
 *The portable prototype is turned while its graphical heading display responds. This demonstrates the prototype's heading behavior; it is not a formal accuracy test.*
 

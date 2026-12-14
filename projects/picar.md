@@ -12,9 +12,9 @@ I used a Raspberry Pi-based wheeled robot to gain hands-on experience working wi
 
 I assembled and experimented with the PiCar using AI-assisted development and physical testing. I demonstrated object following using a red folder as a target: the robot responds to the moving target, changes its steering, and attempts to maintain distance.
 
-[<img src="../media/picar/object-following-preview.jpg" alt="PiCar facing a red folder during object following" width="240">](../media/picar/object-following.mp4)
+[<img src="../media/picar/object-following-preview.jpg" alt="PiCar facing a red folder during object following" width="240">](https://www.youtube.com/watch?v=Y0rWwzd2NMk)
 
-[Watch the object-following demonstration (MP4, 36 seconds)](../media/picar/object-following.mp4)
+[Watch the object-following demonstration on YouTube (36 seconds)](https://www.youtube.com/watch?v=Y0rWwzd2NMk)
 
 *This is the actual robot operating in a controlled indoor demonstration. The video establishes target-following behavior, not general-purpose autonomous navigation or obstacle avoidance.*
 
