@@ -1,54 +1,50 @@
-# Tracked Robot Simulation and LiDAR Mapping
+[← Back to portfolio](../README.md)
 
-**Organization:** Banergy  
-**Role:** Robotics Engineering Intern  
+# Robotics Simulation & Mapping
+
+**Organization:** Banergy | **Role:** Robotics Engineering Intern
+
 **Platform:** Ubuntu 24.04, ROS 2 Jazzy, Gazebo
 
-## Project Overview
+## Overview
 
-Developed a simulation environment for a tracked robotic platform intended for inspection and rescue applications. The objective was to enable virtual robot operation and environmental mapping without requiring access to the physical robot.
+I developed a simulation environment for a tracked robotic platform intended for inspection and rescue applications. The objective was to enable virtual operation and environmental mapping even when the physical robot was unavailable.
 
-## My Contributions
+## My contributions
 
-- Adapted an existing robot CAD model for use in a robotics simulation environment.
-- Optimized mesh files for simulation.
-- Configured the simulated robot using ROS 2 and Gazebo.
-- Integrated Xbox controller input for manual robot operation.
+- Adapted an existing robot CAD model and optimized its mesh files for use in simulation.
+- Configured the simulated tracked robot with ROS 2 and Gazebo.
+- Integrated Xbox controller input for manual operation of the simulated robot.
 - Integrated simulated LiDAR data for environmental mapping.
 - Troubleshot robot behavior, sensor configuration, and communication between software components.
 - Recorded demonstrations of robot operation and mapping functionality.
 
-## Technologies Used
-
-- ROS 2 Jazzy
-- Gazebo
-- Ubuntu 24.04
-- LiDAR
-- CAD and mesh processing
-- Xbox controller
-- Linux command-line tools
-- AI-assisted development and troubleshooting
-
-## Results
-
-Successfully demonstrated manual operation of the simulated tracked robot and LiDAR-based environmental mapping.
-
-The project provided practical experience in robotics simulation, sensor integration, model optimization, and system-level troubleshooting.
-
 ## Demonstrations
 
-### 3D LiDAR Mapping
+### Simulated locomotion
 
-This demonstration shows the simulated tracked robot
-operating in a Gazebo environment and generating a
-3D map using simulated LiDAR data.
+[![Gazebo tracked robot locomotion](../media/tracked-robot/locomotion-preview.jpg)](../media/tracked-robot/Screencast%20from%202026-10-30%2013-49-07.mp4)
 
-The recording is played at 4x speed.
+[Watch the locomotion demonstration (MP4)](../media/tracked-robot/Screencast%20from%202026-10-30%2013-49-07.mp4)
 
-[![Watch the 3D Mapping Demonstration](https://img.youtube.com/vi/DPAH8cPipw4/0.jpg)](https://youtu.be/DPAH8cPipw4)
+*Manual operation of the tracked robot in Gazebo.*
 
-[Watch the demonstration on YouTube](https://youtu.be/DPAH8cPipw4)
+### 3D LiDAR mapping
 
-## Project Attribution
+[![Watch the 3D mapping demonstration](https://img.youtube.com/vi/DPAH8cPipw4/0.jpg)](https://youtu.be/DPAH8cPipw4)
 
-Completed during my robotics engineering internship at Banergy. Shared with permission.
+[Watch the mapping demonstration on YouTube](https://youtu.be/DPAH8cPipw4) · [Repository video (MP4)](../media/tracked-robot/TrackRat_Mapping_Demo.mp4)
+
+*The simulated robot operates in a Gazebo environment and generates a 3D map using simulated LiDAR data. The recording is played at 4× speed.*
+
+## Results and engineering lessons
+
+Successfully demonstrated manual operation of the simulated tracked robot and LiDAR-based environmental mapping. The project provided practical experience in adapting mechanical models for simulation, sensor configuration, operator control, and system-level troubleshooting.
+
+These demonstrations validate the simulated environment and software integration, not physical-world accuracy, autonomy, or operational performance.
+
+**Tools and technologies:** ROS 2 Jazzy, Gazebo, Ubuntu 24.04, LiDAR, CAD and mesh processing, Xbox controller, Linux command-line tools, AI-assisted development and troubleshooting.
+
+*Collaborative project at Banergy. Project description and selected media shared with permission.*
+
+[← Back to portfolio](../README.md)
