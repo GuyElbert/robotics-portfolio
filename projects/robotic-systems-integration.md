@@ -36,9 +36,9 @@ I worked on the hardware-to-software path for gas, range, and environmental meas
 
 ## Tunnel Rat — NDRF rescue trials
 
-[![Tunnel Rat operator monitoring a rescue retrieval trial](../media/systems-integration/tunnel-rat-trials-preview.jpg)](../media/systems-integration/tunnel-rat-ndrf-trials.mp4)
+[![Tunnel Rat operator monitoring a rescue retrieval trial](../media/systems-integration/tunnel-rat-trials-preview.jpg)](https://www.youtube.com/watch?v=Z1B6nFHoGRY)
 
-[Watch the full Banergy rescue-trial video (MP4, 2:25)](../media/systems-integration/tunnel-rat-ndrf-trials.mp4)
+[Watch the full Banergy rescue-trial video on YouTube (2:25)](https://www.youtube.com/watch?v=Z1B6nFHoGRY)
 
 *Banergy's Tunnel Rat during borewell search-and-rescue trials with India's National Disaster Response Force (NDRF). My contribution to the collaborative project was integrating and troubleshooting gas and environmental sensors and their associated monitoring software before these trials. The footage demonstrates the team's wider robotic retrieval capabilities; the two-way audio integration was developed later.*
 
